@@ -569,7 +569,7 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Binary = Binary.FromText(\"U2NlbmFyaW8sU2NlbmFyaW8gT3JkZXIsUmV2ZW51ZSxFQklUREEsRW5kaW5nIENhc2gsTWluaW11bSBDYXNoLEVCSVREQSBNYXJnaW4sQ0NDIERheXMKVXBzaWRlLDEsMTg3Njc0OTA0OS4yNCwyMDYyNTU4MDguMTIsMjkzMjg2OTc5LjQ3LDI3NDIwMTcyMy4zNiwwLjEwOTkwMSwzNi44NQpCYXNlLDIsMTc5MDgxMjE3Ny44LDE2NDM4MTA1MS40LDI0NTYyOTAyNS44MSwyMzYzMDM4MTkuMTIsMC4wOTE3OTEsNDUuODUKRG93bnNpZGUsMywxNjk1MzI2NzY1LjA5LDExODU0MTI1Mi44OSwxODU2MDA4MDcuNzIsMTgzMzk2NzYyLjQ2LDAuMDY5OTIyLDU5Ljg1ClN0cmVzcyw0LDE1OTk4NDEzNTIuMzksNzEyOTY4MzQuODcsMTE1ODc3NjgzLjkyLDExNTg3NzY4My45MiwwLjA0NDU2NSw3Ny44NQo=\", BinaryEncoding.Base64),",
+                "    Binary = Binary.FromText(\"U2NlbmFyaW8sU2NlbmFyaW8gT3JkZXIsUmV2ZW51ZSxFQklUREEsRW5kaW5nIENhc2gsTWluaW11bSBDYXNoLEVCSVREQSBNYXJnaW4sQ0NDIERheXMKVXBzaWRlLDEsMTg3Njc0OTA0OS4yNCwyMDYyNTU4MDguMTIsMjkzMjg2OTc5LjQ4LDI3NDIwMTcyMy4zNywwLjEwOTkwMSwzNi44NQpCYXNlLDIsMTc5MDgxMjE3Ny44LDE2NDM4MTA1MS40LDI0NTYyOTAyNS44MywyMzYzMDM4MTkuMTQsMC4wOTE3OTEsNDUuODUKRG93bnNpZGUsMywxNjk1MzI2NzY1LjA5LDExODU0MTI1Mi44OSwxODU2MDA4MDcuNzMsMTgzMzk2NzYyLjQ3LDAuMDY5OTIyLDU5Ljg1ClN0cmVzcyw0LDE1OTk4NDEzNTIuMzksNzEyOTY4MzQuODcsMTE4MDc1MzY2Ljg1LDExODA3NTM2Ni44NSwwLjA0NDU2NSw3Ny44NQo=\", BinaryEncoding.Base64),",
                 "    Source = Csv.Document(Binary, [Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
                 "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
                 "    Typed = Table.TransformColumnTypes(Promoted, {{\"Scenario\", type text}, {\"Scenario Order\", Int64.Type}, {\"Revenue\", type number}, {\"EBITDA\", type number}, {\"Ending Cash\", type number}, {\"Minimum Cash\", type number}, {\"EBITDA Margin\", type number}, {\"CCC Days\", type number}}, \"en-US\")",
@@ -693,7 +693,7 @@
               "type": "m",
               "expression": [
                 "let",
-                "    Binary = Binary.FromText(\"UmlzayBNZXRyaWMsVmFsdWUsVW5pdApSZXZlbnVlIFAxMCwxNjE5MzI0NzY1LjQ2MyxUUlkKUmV2ZW51ZSBQNTAsMTc4ODc5MTY0NS45MDUsVFJZClJldmVudWUgUDkwLDE5NTg3NDAzNzYuNzY1LFRSWQpFQklUREEgUDEwLDYwMzI0NTgwLjk2NCxUUlkKRUJJVERBIFA1MCwxNjM2NjIwNDEuMTksVFJZCkVCSVREQSBQOTAsMjY4NTMxMTg4Ljc4MDAwMDEsVFJZClByb2JhYmlsaXR5IEVCSVREQSBCZWxvdyBCdWRnZXQsMC40NzYyLFBlcmNlbnQKUHJvYmFiaWxpdHkgTmVnYXRpdmUgQ2FzaCwwLjAsUGVyY2VudApFbmRpbmcgQ2FzaCBQMTAsMTcwMDQxNTI3LjkwNyxUUlkK\", BinaryEncoding.Base64),",
+                "    Binary = Binary.FromText(\"UmlzayBNZXRyaWMsVmFsdWUsVW5pdApSZXZlbnVlIFAxMCwxNjE5MzI0NzY1LjQ2MyxUUlkKUmV2ZW51ZSBQNTAsMTc4ODc5MTY0NS45MDUsVFJZClJldmVudWUgUDkwLDE5NTg3NDAzNzYuNzY1LFRSWQpFQklUREEgUDEwLDYwMzI0NTgwLjk2NCxUUlkKRUJJVERBIFA1MCwxNjM2NjIwNDEuMTksVFJZCkVCSVREQSBQOTAsMjY4NTMxMTg4Ljc4MDAwMDEsVFJZClByb2JhYmlsaXR5IEVCSVREQSBCZWxvdyBCdWRnZXQsMC40NzYyLFBlcmNlbnQKUHJvYmFiaWxpdHkgTmVnYXRpdmUgQ2FzaCwwLjAsUGVyY2VudApFbmRpbmcgQ2FzaCBQMTAsMTcwMDQxNTI3LjkyNzAwMDAyLFRSWQo=\", BinaryEncoding.Base64),",
                 "    Source = Csv.Document(Binary, [Delimiter=\",\", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
                 "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
                 "    Typed = Table.TransformColumnTypes(Promoted, {{\"Risk Metric\", type text}, {\"Value\", type number}, {\"Unit\", type text}}, \"en-US\")",
