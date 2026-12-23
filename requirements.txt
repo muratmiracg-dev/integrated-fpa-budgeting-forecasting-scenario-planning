@@ -4,6 +4,6 @@ scikit-learn==1.8.0
 scipy==1.17.0
 matplotlib==3.10.8
 reportlab==4.4.9
-pypdf==6.21.4
+pypdf==7.4.2
 pytest==9.0.3
 ruff==0.12.5
